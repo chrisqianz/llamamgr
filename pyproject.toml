@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llamamgr"
+version = "1.0.0"
+description = "llama.cpp llama-server 终端管理 TUI（Textual）"
+requires-python = ">=3.10"
+dependencies = [
+    "textual>=0.80",
+    "psutil>=5.9",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-asyncio>=0.23", "ruff>=0.5"]
+
+[project.scripts]
+llamamgr = "llamamgr.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+
+target-version = "py310"
+
+[tool.setuptools.package-data]
+llamamgr = ["*.json"]
+
+[tool.ruff.lint]
+ignore = ["RUF012", "BLE001"]  # Textual BINDINGS 惯用法；UI 回调隔离故意宽捕获

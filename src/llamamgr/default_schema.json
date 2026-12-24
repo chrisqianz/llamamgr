@@ -1,0 +1,3051 @@
+{
+ "engine_version": "build-13",
+ "source": "llama-server --help (build-13)",
+ "params": [
+  {
+   "flag": "-h",
+   "long_name": "--help",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "print usage and exit"
+  },
+  {
+   "flag": "--help",
+   "long_name": "--help",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "print usage and exit"
+  },
+  {
+   "flag": "--usage",
+   "long_name": "--usage",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "print usage and exit"
+  },
+  {
+   "flag": "--version",
+   "long_name": "--version",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "show version and build info"
+  },
+  {
+   "flag": "-cl",
+   "long_name": "--cache-list",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "show list of models in cache"
+  },
+  {
+   "flag": "--cache-list",
+   "long_name": "--cache-list",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "show list of models in cache"
+  },
+  {
+   "flag": "--completion-bash",
+   "long_name": "--completion-bash",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "print source-able bash completion script for llama.cpp"
+  },
+  {
+   "flag": "-t",
+   "long_name": "--threads",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "number of CPU threads to use during generation (default: -1)"
+  },
+  {
+   "flag": "--threads",
+   "long_name": "--threads",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "number of CPU threads to use during generation (default: -1)"
+  },
+  {
+   "flag": "-tb",
+   "long_name": "--threads-batch",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "number of threads to use during batch and prompt processing (default:"
+  },
+  {
+   "flag": "--threads-batch",
+   "long_name": "--threads-batch",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "number of threads to use during batch and prompt processing (default:"
+  },
+  {
+   "flag": "-C",
+   "long_name": "--cpu-mask",
+   "kind": "value",
+   "placeholder": "M",
+   "help": "CPU affinity mask: arbitrarily long hex. Complements cpu-range"
+  },
+  {
+   "flag": "--cpu-mask",
+   "long_name": "--cpu-mask",
+   "kind": "value",
+   "placeholder": "M",
+   "help": "CPU affinity mask: arbitrarily long hex. Complements cpu-range"
+  },
+  {
+   "flag": "-Cr",
+   "long_name": "--cpu-range",
+   "kind": "value",
+   "placeholder": "lo-hi",
+   "help": "range of CPUs for affinity. Complements --cpu-mask"
+  },
+  {
+   "flag": "--cpu-range",
+   "long_name": "--cpu-range",
+   "kind": "value",
+   "placeholder": "lo-hi",
+   "help": "range of CPUs for affinity. Complements --cpu-mask"
+  },
+  {
+   "flag": "--cpu-strict",
+   "long_name": "--cpu-strict",
+   "kind": "value",
+   "placeholder": "<0|1>",
+   "help": "use strict CPU placement (default: 0)"
+  },
+  {
+   "flag": "--prio",
+   "long_name": "--prio",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "set process/thread priority : low(-1), normal(0), medium(1), high(2),"
+  },
+  {
+   "flag": "--poll",
+   "long_name": "--poll",
+   "kind": "value",
+   "placeholder": "<0...100>",
+   "help": "use polling level to wait for work (0 - no polling, default: 50)"
+  },
+  {
+   "flag": "-Cb",
+   "long_name": "--cpu-mask-batch",
+   "kind": "value",
+   "placeholder": "M",
+   "help": "CPU affinity mask: arbitrarily long hex. Complements cpu-range-batch"
+  },
+  {
+   "flag": "--cpu-mask-batch",
+   "long_name": "--cpu-mask-batch",
+   "kind": "value",
+   "placeholder": "M",
+   "help": "CPU affinity mask: arbitrarily long hex. Complements cpu-range-batch"
+  },
+  {
+   "flag": "-Crb",
+   "long_name": "--cpu-range-batch",
+   "kind": "value",
+   "placeholder": "lo-hi",
+   "help": "ranges of CPUs for affinity. Complements --cpu-mask-batch"
+  },
+  {
+   "flag": "--cpu-range-batch",
+   "long_name": "--cpu-range-batch",
+   "kind": "value",
+   "placeholder": "lo-hi",
+   "help": "ranges of CPUs for affinity. Complements --cpu-mask-batch"
+  },
+  {
+   "flag": "--cpu-strict-batch",
+   "long_name": "--cpu-strict-batch",
+   "kind": "value",
+   "placeholder": "<0|1>",
+   "help": "use strict CPU placement (default: same as --cpu-strict)"
+  },
+  {
+   "flag": "--prio-batch",
+   "long_name": "--prio-batch",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "set process/thread priority : 0-normal, 1-medium, 2-high, 3-realtime"
+  },
+  {
+   "flag": "--poll-batch",
+   "long_name": "--poll-batch",
+   "kind": "value",
+   "placeholder": "<0|1>",
+   "help": "use polling to wait for work (default: same as --poll)"
+  },
+  {
+   "flag": "-c",
+   "long_name": "--ctx-size",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "size of the prompt context (default: 0, 0 = loaded from model)"
+  },
+  {
+   "flag": "--ctx-size",
+   "long_name": "--ctx-size",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "size of the prompt context (default: 0, 0 = loaded from model)"
+  },
+  {
+   "flag": "-n",
+   "long_name": "--predict",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "number of tokens to predict (default: -1, -1 = infinity)"
+  },
+  {
+   "flag": "--predict",
+   "long_name": "--predict",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "number of tokens to predict (default: -1, -1 = infinity)"
+  },
+  {
+   "flag": "--n-predict",
+   "long_name": "--n-predict",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "number of tokens to predict (default: -1, -1 = infinity)"
+  },
+  {
+   "flag": "-b",
+   "long_name": "--batch-size",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "logical maximum batch size (default: 2048)"
+  },
+  {
+   "flag": "--batch-size",
+   "long_name": "--batch-size",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "logical maximum batch size (default: 2048)"
+  },
+  {
+   "flag": "-ub",
+   "long_name": "--ubatch-size",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "physical maximum batch size (default: 512)"
+  },
+  {
+   "flag": "--ubatch-size",
+   "long_name": "--ubatch-size",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "physical maximum batch size (default: 512)"
+  },
+  {
+   "flag": "--keep",
+   "long_name": "--keep",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "number of tokens to keep from the initial prompt (default: 0, -1 ="
+  },
+  {
+   "flag": "--swa-full",
+   "long_name": "--swa-full",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "use full-size SWA cache (default: false)"
+  },
+  {
+   "flag": "-fa",
+   "long_name": "--flash-attn",
+   "kind": "boolval",
+   "placeholder": "[on|off|auto]",
+   "help": "set Flash Attention use ('on', 'off', or 'auto', default: 'auto')"
+  },
+  {
+   "flag": "--flash-attn",
+   "long_name": "--flash-attn",
+   "kind": "boolval",
+   "placeholder": "[on|off|auto]",
+   "help": "set Flash Attention use ('on', 'off', or 'auto', default: 'auto')"
+  },
+  {
+   "flag": "--perf",
+   "long_name": "--perf",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "whether to enable internal libllama performance timings (default:"
+  },
+  {
+   "flag": "--no-perf",
+   "long_name": "--no-perf",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "whether to enable internal libllama performance timings (default:"
+  },
+  {
+   "flag": "-e",
+   "long_name": "--escape",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "whether to process escapes sequences (\\n, \\r, \\t, \\', \\\", \\\\)"
+  },
+  {
+   "flag": "--escape",
+   "long_name": "--escape",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "whether to process escapes sequences (\\n, \\r, \\t, \\', \\\", \\\\)"
+  },
+  {
+   "flag": "--no-escape",
+   "long_name": "--no-escape",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "whether to process escapes sequences (\\n, \\r, \\t, \\', \\\", \\\\)"
+  },
+  {
+   "flag": "--rope-scaling",
+   "long_name": "--rope-scaling",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "{none,linear,yarn}       RoPE frequency scaling method, defaults to linear unless specified by"
+  },
+  {
+   "flag": "--rope-scale",
+   "long_name": "--rope-scale",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "RoPE context scaling factor, expands context by a factor of N"
+  },
+  {
+   "flag": "--rope-freq-base",
+   "long_name": "--rope-freq-base",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "RoPE base frequency, used by NTK-aware scaling (default: loaded from"
+  },
+  {
+   "flag": "--rope-freq-scale",
+   "long_name": "--rope-freq-scale",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "RoPE frequency scaling factor, expands context by a factor of 1/N"
+  },
+  {
+   "flag": "--yarn-orig-ctx",
+   "long_name": "--yarn-orig-ctx",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "YaRN: original context size of model (default: 0 = model training"
+  },
+  {
+   "flag": "--yarn-ext-factor",
+   "long_name": "--yarn-ext-factor",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "YaRN: extrapolation mix factor (default: -1.00, 0.0 = full"
+  },
+  {
+   "flag": "--yarn-attn-factor",
+   "long_name": "--yarn-attn-factor",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "YaRN: scale sqrt(t) or attention magnitude (default: -1.00)"
+  },
+  {
+   "flag": "--yarn-beta-slow",
+   "long_name": "--yarn-beta-slow",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "YaRN: high correction dim or alpha (default: -1.00)"
+  },
+  {
+   "flag": "--yarn-beta-fast",
+   "long_name": "--yarn-beta-fast",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "YaRN: low correction dim or beta (default: -1.00)"
+  },
+  {
+   "flag": "-kvo",
+   "long_name": "--kv-offload",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--kv-offload",
+   "long_name": "--kv-offload",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "-nkvo",
+   "long_name": "--kv-offload",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--no-kv-offload",
+   "long_name": "--no-kv-offload",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--repack",
+   "long_name": "--repack",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "whether to enable weight repacking (default: enabled)"
+  },
+  {
+   "flag": "-nr",
+   "long_name": "--repack",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "whether to enable weight repacking (default: enabled)"
+  },
+  {
+   "flag": "--no-repack",
+   "long_name": "--no-repack",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "whether to enable weight repacking (default: enabled)"
+  },
+  {
+   "flag": "--no-host",
+   "long_name": "--no-host",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "bypass host buffer allowing extra buffers to be used"
+  },
+  {
+   "flag": "-ctk",
+   "long_name": "--cache-type-k",
+   "kind": "value",
+   "placeholder": "TYPE",
+   "help": "KV cache data type for K"
+  },
+  {
+   "flag": "--cache-type-k",
+   "long_name": "--cache-type-k",
+   "kind": "value",
+   "placeholder": "TYPE",
+   "help": "KV cache data type for K"
+  },
+  {
+   "flag": "-ctv",
+   "long_name": "--cache-type-v",
+   "kind": "value",
+   "placeholder": "TYPE",
+   "help": "KV cache data type for V"
+  },
+  {
+   "flag": "--cache-type-v",
+   "long_name": "--cache-type-v",
+   "kind": "value",
+   "placeholder": "TYPE",
+   "help": "KV cache data type for V"
+  },
+  {
+   "flag": "--rpc",
+   "long_name": "--rpc",
+   "kind": "value",
+   "placeholder": "SERVERS",
+   "help": "comma-separated list of RPC servers (host:port)"
+  },
+  {
+   "flag": "-lm",
+   "long_name": "--load-mode",
+   "kind": "value",
+   "placeholder": "MODE",
+   "help": "model loading mode (default: auto)"
+  },
+  {
+   "flag": "--load-mode",
+   "long_name": "--load-mode",
+   "kind": "value",
+   "placeholder": "MODE",
+   "help": "model loading mode (default: auto)"
+  },
+  {
+   "flag": "-lzm",
+   "long_name": "--lazy-mode",
+   "kind": "value",
+   "placeholder": "MODE",
+   "help": "on-demand reading of certain tensors, for example per-layer embeddings"
+  },
+  {
+   "flag": "--lazy-mode",
+   "long_name": "--lazy-mode",
+   "kind": "value",
+   "placeholder": "MODE",
+   "help": "on-demand reading of certain tensors, for example per-layer embeddings"
+  },
+  {
+   "flag": "--numa",
+   "long_name": "--numa",
+   "kind": "value",
+   "placeholder": "TYPE",
+   "help": "attempt optimizations that help on some NUMA systems"
+  },
+  {
+   "flag": "-dev",
+   "long_name": "--device",
+   "kind": "value",
+   "placeholder": "<dev1,dev2,..>",
+   "help": "comma-separated list of devices to use for offloading (none = don't"
+  },
+  {
+   "flag": "--device",
+   "long_name": "--device",
+   "kind": "value",
+   "placeholder": "<dev1,dev2,..>",
+   "help": "comma-separated list of devices to use for offloading (none = don't"
+  },
+  {
+   "flag": "--list-devices",
+   "long_name": "--list-devices",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "print list of available devices and exit"
+  },
+  {
+   "flag": "-ot",
+   "long_name": "--override-tensor",
+   "kind": "value",
+   "placeholder": "<tensor name pattern>=<buffer type>,...",
+   "help": ""
+  },
+  {
+   "flag": "--override-tensor",
+   "long_name": "--override-tensor",
+   "kind": "value",
+   "placeholder": "<tensor name pattern>=<buffer type>,...",
+   "help": ""
+  },
+  {
+   "flag": "-cmoe",
+   "long_name": "--cpu-moe",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "keep all Mixture of Experts (MoE) weights in the CPU"
+  },
+  {
+   "flag": "--cpu-moe",
+   "long_name": "--cpu-moe",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "keep all Mixture of Experts (MoE) weights in the CPU"
+  },
+  {
+   "flag": "-ncmoe",
+   "long_name": "--n-cpu-moe",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "keep the Mixture of Experts (MoE) weights of the first N layers in the"
+  },
+  {
+   "flag": "--n-cpu-moe",
+   "long_name": "--n-cpu-moe",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "keep the Mixture of Experts (MoE) weights of the first N layers in the"
+  },
+  {
+   "flag": "--moe-cache-mib",
+   "long_name": "--moe-cache-mib",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "GPU cache size in MiB for the MoE experts kept in the CPU. with"
+  },
+  {
+   "flag": "--moe-cache-cpu-share",
+   "long_name": "--moe-cache-cpu-share",
+   "kind": "value",
+   "placeholder": "F",
+   "help": "share of the MoE cache misses that the CPU computes from the host"
+  },
+  {
+   "flag": "--moe-cache-fit",
+   "long_name": "--moe-cache-fit",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "pick the MoE cache arguments that are not given from the free memory"
+  },
+  {
+   "flag": "-ncffn",
+   "long_name": "--n-cpu-ffn",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "keep the dense FFN weights of the first N layers in the CPU"
+  },
+  {
+   "flag": "--n-cpu-ffn",
+   "long_name": "--n-cpu-ffn",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "keep the dense FFN weights of the first N layers in the CPU"
+  },
+  {
+   "flag": "-ngl",
+   "long_name": "--gpu-layers",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "max. number of layers to store in VRAM, either an exact number,"
+  },
+  {
+   "flag": "--gpu-layers",
+   "long_name": "--gpu-layers",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "max. number of layers to store in VRAM, either an exact number,"
+  },
+  {
+   "flag": "--n-gpu-layers",
+   "long_name": "--n-gpu-layers",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "max. number of layers to store in VRAM, either an exact number,"
+  },
+  {
+   "flag": "-sm",
+   "long_name": "--split-mode",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "{none,layer,row,tensor}"
+  },
+  {
+   "flag": "--split-mode",
+   "long_name": "--split-mode",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "{none,layer,row,tensor}"
+  },
+  {
+   "flag": "-ts",
+   "long_name": "--tensor-split",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "N0,N1,N2,...      fraction of the model to offload to each GPU, comma-separated list of"
+  },
+  {
+   "flag": "--tensor-split",
+   "long_name": "--tensor-split",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "N0,N1,N2,...      fraction of the model to offload to each GPU, comma-separated list of"
+  },
+  {
+   "flag": "-mg",
+   "long_name": "--main-gpu",
+   "kind": "value",
+   "placeholder": "INDEX",
+   "help": "the GPU to use for the model (with split-mode = none), or for"
+  },
+  {
+   "flag": "--main-gpu",
+   "long_name": "--main-gpu",
+   "kind": "value",
+   "placeholder": "INDEX",
+   "help": "the GPU to use for the model (with split-mode = none), or for"
+  },
+  {
+   "flag": "-fit",
+   "long_name": "--fit",
+   "kind": "boolval",
+   "placeholder": "[on|off]",
+   "help": "whether to adjust unset arguments to fit in device memory ('on' or"
+  },
+  {
+   "flag": "--fit",
+   "long_name": "--fit",
+   "kind": "boolval",
+   "placeholder": "[on|off]",
+   "help": "whether to adjust unset arguments to fit in device memory ('on' or"
+  },
+  {
+   "flag": "-fitt",
+   "long_name": "--fit-target",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "MiB0,MiB1,MiB2,..."
+  },
+  {
+   "flag": "--fit-target",
+   "long_name": "--fit-target",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "MiB0,MiB1,MiB2,..."
+  },
+  {
+   "flag": "-fitc",
+   "long_name": "--fit-ctx",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "minimum ctx size that can be set by --fit option, default: 4096"
+  },
+  {
+   "flag": "--fit-ctx",
+   "long_name": "--fit-ctx",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "minimum ctx size that can be set by --fit option, default: 4096"
+  },
+  {
+   "flag": "--check-tensors",
+   "long_name": "--check-tensors",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "check model tensor data for invalid values (default: false)"
+  },
+  {
+   "flag": "--override-kv",
+   "long_name": "--override-kv",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "KEY=TYPE:VALUE,...        advanced option to override model metadata by key. to specify multiple"
+  },
+  {
+   "flag": "--op-offload",
+   "long_name": "--op-offload",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "whether to offload host tensor operations to device (default: true)"
+  },
+  {
+   "flag": "--no-op-offload",
+   "long_name": "--no-op-offload",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "whether to offload host tensor operations to device (default: true)"
+  },
+  {
+   "flag": "--lora",
+   "long_name": "--lora",
+   "kind": "value",
+   "placeholder": "FNAME",
+   "help": "path to LoRA adapter (use comma-separated values to load multiple"
+  },
+  {
+   "flag": "--lora-scaled",
+   "long_name": "--lora-scaled",
+   "kind": "value",
+   "placeholder": "FNAME:SCALE,...",
+   "help": "path to LoRA adapter with user defined scaling (format:"
+  },
+  {
+   "flag": "--control-vector",
+   "long_name": "--control-vector",
+   "kind": "value",
+   "placeholder": "FNAME",
+   "help": "add a control vector"
+  },
+  {
+   "flag": "--control-vector-scaled",
+   "long_name": "--control-vector-scaled",
+   "kind": "value",
+   "placeholder": "FNAME:SCALE,...",
+   "help": ""
+  },
+  {
+   "flag": "--control-vector-layer-range",
+   "long_name": "--control-vector-layer-range",
+   "kind": "value",
+   "placeholder": "START",
+   "help": "END"
+  },
+  {
+   "flag": "-m",
+   "long_name": "--model",
+   "kind": "value",
+   "placeholder": "FNAME",
+   "help": "model path to load"
+  },
+  {
+   "flag": "--model",
+   "long_name": "--model",
+   "kind": "value",
+   "placeholder": "FNAME",
+   "help": "model path to load"
+  },
+  {
+   "flag": "--ple",
+   "long_name": "--ple",
+   "kind": "value",
+   "placeholder": "FNAME,...",
+   "help": "extra GGUF shards for the model, comma separated; may be given more"
+  },
+  {
+   "flag": "--shard",
+   "long_name": "--shard",
+   "kind": "value",
+   "placeholder": "FNAME,...",
+   "help": "extra GGUF shards for the model, comma separated; may be given more"
+  },
+  {
+   "flag": "-mu",
+   "long_name": "--model-url",
+   "kind": "value",
+   "placeholder": "MODEL_URL",
+   "help": "model download url (default: unused)"
+  },
+  {
+   "flag": "--model-url",
+   "long_name": "--model-url",
+   "kind": "value",
+   "placeholder": "MODEL_URL",
+   "help": "model download url (default: unused)"
+  },
+  {
+   "flag": "-dr",
+   "long_name": "--docker-repo",
+   "kind": "boolval",
+   "placeholder": "[<repo>/]",
+   "help": "<model>[:quant]"
+  },
+  {
+   "flag": "--docker-repo",
+   "long_name": "--docker-repo",
+   "kind": "boolval",
+   "placeholder": "[<repo>/]",
+   "help": "<model>[:quant]"
+  },
+  {
+   "flag": "-hf",
+   "long_name": "--hf-repo",
+   "kind": "value",
+   "placeholder": "<user>",
+   "help": "/<model>[:quant]"
+  },
+  {
+   "flag": "-hfr",
+   "long_name": "--hf-repo",
+   "kind": "value",
+   "placeholder": "<user>",
+   "help": "/<model>[:quant]"
+  },
+  {
+   "flag": "--hf-repo",
+   "long_name": "--hf-repo",
+   "kind": "value",
+   "placeholder": "<user>",
+   "help": "/<model>[:quant]"
+  },
+  {
+   "flag": "-hff",
+   "long_name": "--hf-file",
+   "kind": "value",
+   "placeholder": "FILE",
+   "help": "Hugging Face model file. If specified, it will override the quant in"
+  },
+  {
+   "flag": "--hf-file",
+   "long_name": "--hf-file",
+   "kind": "value",
+   "placeholder": "FILE",
+   "help": "Hugging Face model file. If specified, it will override the quant in"
+  },
+  {
+   "flag": "-hft",
+   "long_name": "--hf-token",
+   "kind": "value",
+   "placeholder": "TOKEN",
+   "help": "Hugging Face access token (default: value from HF_TOKEN environment"
+  },
+  {
+   "flag": "--hf-token",
+   "long_name": "--hf-token",
+   "kind": "value",
+   "placeholder": "TOKEN",
+   "help": "Hugging Face access token (default: value from HF_TOKEN environment"
+  },
+  {
+   "flag": "--log-disable",
+   "long_name": "--log-disable",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "Log disable"
+  },
+  {
+   "flag": "--log-file",
+   "long_name": "--log-file",
+   "kind": "value",
+   "placeholder": "FNAME",
+   "help": "Log to file"
+  },
+  {
+   "flag": "--log-jsonl",
+   "long_name": "--log-jsonl",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "Log as JSONL (one JSON object per line) to stdout, this also disables"
+  },
+  {
+   "flag": "--no-log-jsonl",
+   "long_name": "--no-log-jsonl",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "Log as JSONL (one JSON object per line) to stdout, this also disables"
+  },
+  {
+   "flag": "--log-colors",
+   "long_name": "--log-colors",
+   "kind": "boolval",
+   "placeholder": "[on|off|auto]",
+   "help": "Set colored logging ('on', 'off', or 'auto', default: 'auto')"
+  },
+  {
+   "flag": "-v",
+   "long_name": "--verbose",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "Set verbosity level to infinity (i.e. log all messages, useful for"
+  },
+  {
+   "flag": "--verbose",
+   "long_name": "--verbose",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "Set verbosity level to infinity (i.e. log all messages, useful for"
+  },
+  {
+   "flag": "--log-verbose",
+   "long_name": "--log-verbose",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "Set verbosity level to infinity (i.e. log all messages, useful for"
+  },
+  {
+   "flag": "--offline",
+   "long_name": "--offline",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "Offline mode: forces use of cache, prevents network access"
+  },
+  {
+   "flag": "-lv",
+   "long_name": "--verbosity",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "Set the verbosity threshold. Messages with a higher verbosity will be"
+  },
+  {
+   "flag": "--verbosity",
+   "long_name": "--verbosity",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "Set the verbosity threshold. Messages with a higher verbosity will be"
+  },
+  {
+   "flag": "--log-verbosity",
+   "long_name": "--log-verbosity",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "Set the verbosity threshold. Messages with a higher verbosity will be"
+  },
+  {
+   "flag": "--log-prefix",
+   "long_name": "--log-prefix",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "Enable prefix in log messages"
+  },
+  {
+   "flag": "--no-log-prefix",
+   "long_name": "--no-log-prefix",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "Enable prefix in log messages"
+  },
+  {
+   "flag": "--log-timestamps",
+   "long_name": "--log-timestamps",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "Enable timestamps in log messages"
+  },
+  {
+   "flag": "--no-log-timestamps",
+   "long_name": "--no-log-timestamps",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "Enable timestamps in log messages"
+  },
+  {
+   "flag": "--spec-draft-type-k",
+   "long_name": "--spec-draft-type-k",
+   "kind": "value",
+   "placeholder": "TYPE",
+   "help": ""
+  },
+  {
+   "flag": "-ctkd",
+   "long_name": "--spec-draft-type-k",
+   "kind": "value",
+   "placeholder": "TYPE",
+   "help": ""
+  },
+  {
+   "flag": "--cache-type-k-draft",
+   "long_name": "--cache-type-k-draft",
+   "kind": "value",
+   "placeholder": "TYPE",
+   "help": ""
+  },
+  {
+   "flag": "--spec-draft-type-v",
+   "long_name": "--spec-draft-type-v",
+   "kind": "value",
+   "placeholder": "TYPE",
+   "help": ""
+  },
+  {
+   "flag": "-ctvd",
+   "long_name": "--spec-draft-type-v",
+   "kind": "value",
+   "placeholder": "TYPE",
+   "help": ""
+  },
+  {
+   "flag": "--cache-type-v-draft",
+   "long_name": "--cache-type-v-draft",
+   "kind": "value",
+   "placeholder": "TYPE",
+   "help": ""
+  },
+  {
+   "flag": "--samplers",
+   "long_name": "--samplers",
+   "kind": "value",
+   "placeholder": "SAMPLERS",
+   "help": "samplers that will be used for generation in the order, separated by"
+  },
+  {
+   "flag": "-s",
+   "long_name": "--seed",
+   "kind": "value",
+   "placeholder": "SEED",
+   "help": "RNG seed (default: -1, use random seed for -1)"
+  },
+  {
+   "flag": "--seed",
+   "long_name": "--seed",
+   "kind": "value",
+   "placeholder": "SEED",
+   "help": "RNG seed (default: -1, use random seed for -1)"
+  },
+  {
+   "flag": "--sampler-seq",
+   "long_name": "--sampler-seq",
+   "kind": "value",
+   "placeholder": "SEQUENCE",
+   "help": ""
+  },
+  {
+   "flag": "--sampling-seq",
+   "long_name": "--sampling-seq",
+   "kind": "value",
+   "placeholder": "SEQUENCE",
+   "help": ""
+  },
+  {
+   "flag": "--ignore-eos",
+   "long_name": "--ignore-eos",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "ignore end of stream token and continue generating (implies"
+  },
+  {
+   "flag": "--temp",
+   "long_name": "--temp",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "temperature (default: 0.80)"
+  },
+  {
+   "flag": "--temperature",
+   "long_name": "--temperature",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "temperature (default: 0.80)"
+  },
+  {
+   "flag": "--top-k",
+   "long_name": "--top-k",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "top-k sampling (default: 40, 0 = disabled)"
+  },
+  {
+   "flag": "--top-p",
+   "long_name": "--top-p",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "top-p sampling (default: 0.95, 1.0 = disabled)"
+  },
+  {
+   "flag": "--min-p",
+   "long_name": "--min-p",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "min-p sampling (default: 0.05, 0.0 = disabled)"
+  },
+  {
+   "flag": "--top-nsigma",
+   "long_name": "--top-nsigma",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "top-n-sigma sampling (default: -1.00, -1.0 = disabled)"
+  },
+  {
+   "flag": "--top-n-sigma",
+   "long_name": "--top-n-sigma",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "top-n-sigma sampling (default: -1.00, -1.0 = disabled)"
+  },
+  {
+   "flag": "--xtc-probability",
+   "long_name": "--xtc-probability",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "xtc probability (default: 0.00, 0.0 = disabled)"
+  },
+  {
+   "flag": "--xtc-threshold",
+   "long_name": "--xtc-threshold",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "xtc threshold (default: 0.10, 1.0 = disabled)"
+  },
+  {
+   "flag": "--typical",
+   "long_name": "--typical",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "locally typical sampling, parameter p (default: 1.00, 1.0 = disabled)"
+  },
+  {
+   "flag": "--typical-p",
+   "long_name": "--typical-p",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "locally typical sampling, parameter p (default: 1.00, 1.0 = disabled)"
+  },
+  {
+   "flag": "--repeat-last-n",
+   "long_name": "--repeat-last-n",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "last n tokens to consider for penalize (default: 64, 0 = disabled)"
+  },
+  {
+   "flag": "--repeat-penalty",
+   "long_name": "--repeat-penalty",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "penalize repeat sequence of tokens (default: 1.00, 1.0 = disabled)"
+  },
+  {
+   "flag": "--presence-penalty",
+   "long_name": "--presence-penalty",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "repeat alpha presence penalty (default: 0.00, 0.0 = disabled)"
+  },
+  {
+   "flag": "--frequency-penalty",
+   "long_name": "--frequency-penalty",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "repeat alpha frequency penalty (default: 0.00, 0.0 = disabled)"
+  },
+  {
+   "flag": "--dry-multiplier",
+   "long_name": "--dry-multiplier",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "set DRY sampling multiplier (default: 0.00, 0.0 = disabled)"
+  },
+  {
+   "flag": "--dry-base",
+   "long_name": "--dry-base",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "set DRY sampling base value (default: 1.75)"
+  },
+  {
+   "flag": "--dry-allowed-length",
+   "long_name": "--dry-allowed-length",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "set allowed length for DRY sampling (default: 2)"
+  },
+  {
+   "flag": "--dry-penalty-last-n",
+   "long_name": "--dry-penalty-last-n",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "set DRY penalty for the last n tokens (default: 64, 0 = disable)"
+  },
+  {
+   "flag": "--dry-sequence-breaker",
+   "long_name": "--dry-sequence-breaker",
+   "kind": "value",
+   "placeholder": "STRING",
+   "help": "add sequence breaker for DRY sampling, clearing out default breakers"
+  },
+  {
+   "flag": "--adaptive-target",
+   "long_name": "--adaptive-target",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "adaptive-p: select tokens near this probability (valid range 0.0 to"
+  },
+  {
+   "flag": "--adaptive-decay",
+   "long_name": "--adaptive-decay",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "adaptive-p: decay rate for target adaptation over time. lower values"
+  },
+  {
+   "flag": "--dynatemp-range",
+   "long_name": "--dynatemp-range",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "dynamic temperature range (default: 0.00, 0.0 = disabled)"
+  },
+  {
+   "flag": "--dynatemp-exp",
+   "long_name": "--dynatemp-exp",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "dynamic temperature exponent (default: 1.00)"
+  },
+  {
+   "flag": "--mirostat",
+   "long_name": "--mirostat",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "use Mirostat sampling."
+  },
+  {
+   "flag": "--mirostat-lr",
+   "long_name": "--mirostat-lr",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "Mirostat learning rate, parameter eta (default: 0.10)"
+  },
+  {
+   "flag": "--mirostat-ent",
+   "long_name": "--mirostat-ent",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "Mirostat target entropy, parameter tau (default: 5.00)"
+  },
+  {
+   "flag": "-l",
+   "long_name": "--logit-bias",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "TOKEN_ID(+/-)BIAS   modifies the likelihood of token appearing in the completion,"
+  },
+  {
+   "flag": "--logit-bias",
+   "long_name": "--logit-bias",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "TOKEN_ID(+/-)BIAS   modifies the likelihood of token appearing in the completion,"
+  },
+  {
+   "flag": "--grammar",
+   "long_name": "--grammar",
+   "kind": "value",
+   "placeholder": "GRAMMAR",
+   "help": "BNF-like grammar to constrain generations (see samples in grammars/"
+  },
+  {
+   "flag": "--grammar-file",
+   "long_name": "--grammar-file",
+   "kind": "value",
+   "placeholder": "FNAME",
+   "help": "file to read grammar from"
+  },
+  {
+   "flag": "-j",
+   "long_name": "--json-schema",
+   "kind": "value",
+   "placeholder": "SCHEMA",
+   "help": "JSON schema to constrain generations (https://json-schema.org/), e.g."
+  },
+  {
+   "flag": "--json-schema",
+   "long_name": "--json-schema",
+   "kind": "value",
+   "placeholder": "SCHEMA",
+   "help": "JSON schema to constrain generations (https://json-schema.org/), e.g."
+  },
+  {
+   "flag": "-jf",
+   "long_name": "--json-schema-file",
+   "kind": "value",
+   "placeholder": "FILE",
+   "help": "File containing a JSON schema to constrain generations"
+  },
+  {
+   "flag": "--json-schema-file",
+   "long_name": "--json-schema-file",
+   "kind": "value",
+   "placeholder": "FILE",
+   "help": "File containing a JSON schema to constrain generations"
+  },
+  {
+   "flag": "-bs",
+   "long_name": "--backend-sampling",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "enable backend sampling (experimental) (default: disabled)"
+  },
+  {
+   "flag": "--backend-sampling",
+   "long_name": "--backend-sampling",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "enable backend sampling (experimental) (default: disabled)"
+  },
+  {
+   "flag": "--spec-draft-hf",
+   "long_name": "--spec-draft-hf",
+   "kind": "value",
+   "placeholder": "<user>",
+   "help": "/<model>[:quant]"
+  },
+  {
+   "flag": "-hfd",
+   "long_name": "--spec-draft-hf",
+   "kind": "value",
+   "placeholder": "<user>",
+   "help": "/<model>[:quant]"
+  },
+  {
+   "flag": "-hfrd",
+   "long_name": "--spec-draft-hf",
+   "kind": "value",
+   "placeholder": "<user>",
+   "help": "/<model>[:quant]"
+  },
+  {
+   "flag": "--hf-repo-draft",
+   "long_name": "--hf-repo-draft",
+   "kind": "value",
+   "placeholder": "<user>",
+   "help": "/<model>[:quant]"
+  },
+  {
+   "flag": "--spec-draft-threads",
+   "long_name": "--spec-draft-threads",
+   "kind": "value",
+   "placeholder": "N",
+   "help": ""
+  },
+  {
+   "flag": "-td",
+   "long_name": "--spec-draft-threads",
+   "kind": "value",
+   "placeholder": "N",
+   "help": ""
+  },
+  {
+   "flag": "--threads-draft",
+   "long_name": "--threads-draft",
+   "kind": "value",
+   "placeholder": "N",
+   "help": ""
+  },
+  {
+   "flag": "--spec-draft-threads-batch",
+   "long_name": "--spec-draft-threads-batch",
+   "kind": "value",
+   "placeholder": "N",
+   "help": ""
+  },
+  {
+   "flag": "-tbd",
+   "long_name": "--spec-draft-threads-batch",
+   "kind": "value",
+   "placeholder": "N",
+   "help": ""
+  },
+  {
+   "flag": "--threads-batch-draft",
+   "long_name": "--threads-batch-draft",
+   "kind": "value",
+   "placeholder": "N",
+   "help": ""
+  },
+  {
+   "flag": "--spec-draft-cpu-mask",
+   "long_name": "--spec-draft-cpu-mask",
+   "kind": "value",
+   "placeholder": "M",
+   "help": ""
+  },
+  {
+   "flag": "-Cd",
+   "long_name": "--spec-draft-cpu-mask",
+   "kind": "value",
+   "placeholder": "M",
+   "help": ""
+  },
+  {
+   "flag": "--cpu-mask-draft",
+   "long_name": "--cpu-mask-draft",
+   "kind": "value",
+   "placeholder": "M",
+   "help": ""
+  },
+  {
+   "flag": "--spec-draft-cpu-range",
+   "long_name": "--spec-draft-cpu-range",
+   "kind": "value",
+   "placeholder": "lo-hi",
+   "help": ""
+  },
+  {
+   "flag": "-Crd",
+   "long_name": "--spec-draft-cpu-range",
+   "kind": "value",
+   "placeholder": "lo-hi",
+   "help": ""
+  },
+  {
+   "flag": "--cpu-range-draft",
+   "long_name": "--cpu-range-draft",
+   "kind": "value",
+   "placeholder": "lo-hi",
+   "help": ""
+  },
+  {
+   "flag": "--spec-draft-cpu-strict",
+   "long_name": "--spec-draft-cpu-strict",
+   "kind": "value",
+   "placeholder": "<0|1>",
+   "help": ""
+  },
+  {
+   "flag": "--cpu-strict-draft",
+   "long_name": "--cpu-strict-draft",
+   "kind": "value",
+   "placeholder": "<0|1>",
+   "help": ""
+  },
+  {
+   "flag": "--spec-draft-prio",
+   "long_name": "--spec-draft-prio",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "set draft process/thread priority : 0-normal, 1-medium, 2-high,"
+  },
+  {
+   "flag": "--prio-draft",
+   "long_name": "--prio-draft",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "set draft process/thread priority : 0-normal, 1-medium, 2-high,"
+  },
+  {
+   "flag": "--spec-draft-poll",
+   "long_name": "--spec-draft-poll",
+   "kind": "value",
+   "placeholder": "<0|1>",
+   "help": "Use polling to wait for draft model work (default: same as --poll)"
+  },
+  {
+   "flag": "--poll-draft",
+   "long_name": "--poll-draft",
+   "kind": "value",
+   "placeholder": "<0|1>",
+   "help": "Use polling to wait for draft model work (default: same as --poll)"
+  },
+  {
+   "flag": "--spec-draft-cpu-mask-batch",
+   "long_name": "--spec-draft-cpu-mask-batch",
+   "kind": "value",
+   "placeholder": "M",
+   "help": ""
+  },
+  {
+   "flag": "-Cbd",
+   "long_name": "--spec-draft-cpu-mask-batch",
+   "kind": "value",
+   "placeholder": "M",
+   "help": ""
+  },
+  {
+   "flag": "--cpu-mask-batch-draft",
+   "long_name": "--cpu-mask-batch-draft",
+   "kind": "value",
+   "placeholder": "M",
+   "help": ""
+  },
+  {
+   "flag": "--spec-draft-cpu-strict-batch",
+   "long_name": "--spec-draft-cpu-strict-batch",
+   "kind": "value",
+   "placeholder": "<0|1>",
+   "help": ""
+  },
+  {
+   "flag": "--cpu-strict-batch-draft",
+   "long_name": "--cpu-strict-batch-draft",
+   "kind": "value",
+   "placeholder": "<0|1>",
+   "help": ""
+  },
+  {
+   "flag": "--spec-draft-prio-batch",
+   "long_name": "--spec-draft-prio-batch",
+   "kind": "value",
+   "placeholder": "N",
+   "help": ""
+  },
+  {
+   "flag": "--prio-batch-draft",
+   "long_name": "--prio-batch-draft",
+   "kind": "value",
+   "placeholder": "N",
+   "help": ""
+  },
+  {
+   "flag": "--spec-draft-poll-batch",
+   "long_name": "--spec-draft-poll-batch",
+   "kind": "value",
+   "placeholder": "<0|1>",
+   "help": ""
+  },
+  {
+   "flag": "--poll-batch-draft",
+   "long_name": "--poll-batch-draft",
+   "kind": "value",
+   "placeholder": "<0|1>",
+   "help": ""
+  },
+  {
+   "flag": "--spec-draft-override-tensor",
+   "long_name": "--spec-draft-override-tensor",
+   "kind": "value",
+   "placeholder": "<tensor name pattern>=<buffer type>,...",
+   "help": ""
+  },
+  {
+   "flag": "-otd",
+   "long_name": "--spec-draft-override-tensor",
+   "kind": "value",
+   "placeholder": "<tensor name pattern>=<buffer type>,...",
+   "help": ""
+  },
+  {
+   "flag": "--override-tensor-draft",
+   "long_name": "--override-tensor-draft",
+   "kind": "value",
+   "placeholder": "<tensor name pattern>=<buffer type>,...",
+   "help": ""
+  },
+  {
+   "flag": "--spec-draft-cpu-moe",
+   "long_name": "--spec-draft-cpu-moe",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "-cmoed",
+   "long_name": "--spec-draft-cpu-moe",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--cpu-moe-draft",
+   "long_name": "--cpu-moe-draft",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--spec-draft-n-cpu-moe",
+   "long_name": "--spec-draft-n-cpu-moe",
+   "kind": "value",
+   "placeholder": "N",
+   "help": ""
+  },
+  {
+   "flag": "--spec-draft-ncmoe",
+   "long_name": "--spec-draft-ncmoe",
+   "kind": "value",
+   "placeholder": "N",
+   "help": ""
+  },
+  {
+   "flag": "-ncmoed",
+   "long_name": "--spec-draft-n-cpu-moe",
+   "kind": "value",
+   "placeholder": "N",
+   "help": ""
+  },
+  {
+   "flag": "--n-cpu-moe-draft",
+   "long_name": "--n-cpu-moe-draft",
+   "kind": "value",
+   "placeholder": "N",
+   "help": ""
+  },
+  {
+   "flag": "--spec-draft-n-max",
+   "long_name": "--spec-draft-n-max",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "number of tokens to draft for speculative decoding (default: 3)"
+  },
+  {
+   "flag": "--spec-draft-n-min",
+   "long_name": "--spec-draft-n-min",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "minimum number of draft tokens to use for speculative decoding"
+  },
+  {
+   "flag": "--spec-draft-n-ubatch",
+   "long_name": "--spec-draft-n-ubatch",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "physical maximum batch size of the draft context, use a smaller value"
+  },
+  {
+   "flag": "--spec-synth-len",
+   "long_name": "--spec-synth-len",
+   "kind": "value",
+   "placeholder": "L",
+   "help": "target mean synthetic acceptance length, including the target token"
+  },
+  {
+   "flag": "--spec-synth-rates",
+   "long_name": "--spec-synth-rates",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "P0,P1,...            comma-separated unconditional per-position synthetic acceptance"
+  },
+  {
+   "flag": "--spec-draft-p-split",
+   "long_name": "--spec-draft-p-split",
+   "kind": "value",
+   "placeholder": "P",
+   "help": ""
+  },
+  {
+   "flag": "--draft-p-split",
+   "long_name": "--draft-p-split",
+   "kind": "value",
+   "placeholder": "P",
+   "help": ""
+  },
+  {
+   "flag": "--spec-draft-p-min",
+   "long_name": "--spec-draft-p-min",
+   "kind": "value",
+   "placeholder": "P",
+   "help": "minimum speculative decoding probability (greedy) (default: 0.00)"
+  },
+  {
+   "flag": "--draft-p-min",
+   "long_name": "--draft-p-min",
+   "kind": "value",
+   "placeholder": "P",
+   "help": "minimum speculative decoding probability (greedy) (default: 0.00)"
+  },
+  {
+   "flag": "--spec-draft-backend-sampling",
+   "long_name": "--spec-draft-backend-sampling",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--no-spec-draft-backend-sampling",
+   "long_name": "--no-spec-draft-backend-sampling",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--spec-draft-sampling",
+   "long_name": "--spec-draft-sampling",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "{greedy,probabilistic}"
+  },
+  {
+   "flag": "--spec-draft-device",
+   "long_name": "--spec-draft-device",
+   "kind": "value",
+   "placeholder": "<dev1,dev2,..>",
+   "help": ""
+  },
+  {
+   "flag": "-devd",
+   "long_name": "--spec-draft-device",
+   "kind": "value",
+   "placeholder": "<dev1,dev2,..>",
+   "help": ""
+  },
+  {
+   "flag": "--device-draft",
+   "long_name": "--device-draft",
+   "kind": "value",
+   "placeholder": "<dev1,dev2,..>",
+   "help": ""
+  },
+  {
+   "flag": "--spec-draft-ngl",
+   "long_name": "--spec-draft-ngl",
+   "kind": "value",
+   "placeholder": "N",
+   "help": ""
+  },
+  {
+   "flag": "-ngld",
+   "long_name": "--spec-draft-ngl",
+   "kind": "value",
+   "placeholder": "N",
+   "help": ""
+  },
+  {
+   "flag": "--gpu-layers-draft",
+   "long_name": "--gpu-layers-draft",
+   "kind": "value",
+   "placeholder": "N",
+   "help": ""
+  },
+  {
+   "flag": "--n-gpu-layers-draft",
+   "long_name": "--n-gpu-layers-draft",
+   "kind": "value",
+   "placeholder": "N",
+   "help": ""
+  },
+  {
+   "flag": "--spec-draft-model",
+   "long_name": "--spec-draft-model",
+   "kind": "value",
+   "placeholder": "FNAME",
+   "help": ""
+  },
+  {
+   "flag": "-md",
+   "long_name": "--spec-draft-model",
+   "kind": "value",
+   "placeholder": "FNAME",
+   "help": ""
+  },
+  {
+   "flag": "--model-draft",
+   "long_name": "--model-draft",
+   "kind": "value",
+   "placeholder": "FNAME",
+   "help": ""
+  },
+  {
+   "flag": "--spec-type",
+   "long_name": "--spec-type",
+   "kind": "value",
+   "placeholder": "none,draft-simple,draft-eagle3,draft-mtp,draft-dflash,draft-dspark,draft-dflash2,draft-lilicorr,ngram-simple,ngram-map-k,ngram-map-k4v,ngram-mod,ngram-cache",
+   "help": ""
+  },
+  {
+   "flag": "--spec-ngram-mod-n-min",
+   "long_name": "--spec-ngram-mod-n-min",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "minimum number of ngram tokens to use for ngram-based speculative"
+  },
+  {
+   "flag": "--spec-ngram-mod-n-max",
+   "long_name": "--spec-ngram-mod-n-max",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "maximum number of ngram tokens to use for ngram-based speculative"
+  },
+  {
+   "flag": "--spec-ngram-mod-n-match",
+   "long_name": "--spec-ngram-mod-n-match",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "ngram-mod lookup length (default: 24)"
+  },
+  {
+   "flag": "--spec-ngram-simple-size-n",
+   "long_name": "--spec-ngram-simple-size-n",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "ngram size N for ngram-simple speculative decoding, length of lookup"
+  },
+  {
+   "flag": "--spec-ngram-simple-size-m",
+   "long_name": "--spec-ngram-simple-size-m",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "ngram size M for ngram-simple speculative decoding, length of draft"
+  },
+  {
+   "flag": "--spec-ngram-simple-min-hits",
+   "long_name": "--spec-ngram-simple-min-hits",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "minimum hits for ngram-simple speculative decoding (default: 1)"
+  },
+  {
+   "flag": "--spec-ngram-map-k-size-n",
+   "long_name": "--spec-ngram-map-k-size-n",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "ngram size N for ngram-map-k speculative decoding, length of lookup"
+  },
+  {
+   "flag": "--spec-ngram-map-k-size-m",
+   "long_name": "--spec-ngram-map-k-size-m",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "ngram size M for ngram-map-k speculative decoding, length of draft"
+  },
+  {
+   "flag": "--spec-ngram-map-k-min-hits",
+   "long_name": "--spec-ngram-map-k-min-hits",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "minimum hits for ngram-map-k speculative decoding (default: 1)"
+  },
+  {
+   "flag": "--spec-ngram-map-k4v-size-n",
+   "long_name": "--spec-ngram-map-k4v-size-n",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "ngram size N for ngram-map-k4v speculative decoding, length of lookup"
+  },
+  {
+   "flag": "--spec-ngram-map-k4v-size-m",
+   "long_name": "--spec-ngram-map-k4v-size-m",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "ngram size M for ngram-map-k4v speculative decoding, length of draft"
+  },
+  {
+   "flag": "--spec-ngram-map-k4v-min-hits",
+   "long_name": "--spec-ngram-map-k4v-min-hits",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "minimum hits for ngram-map-k4v speculative decoding (default: 1)"
+  },
+  {
+   "flag": "--draft",
+   "long_name": "--draft",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "the argument has been removed. use --spec-draft-n-max or"
+  },
+  {
+   "flag": "--draft-n",
+   "long_name": "--draft-n",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "the argument has been removed. use --spec-draft-n-max or"
+  },
+  {
+   "flag": "--draft-max",
+   "long_name": "--draft-max",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "the argument has been removed. use --spec-draft-n-max or"
+  },
+  {
+   "flag": "--draft-min",
+   "long_name": "--draft-min",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "the argument has been removed. use --spec-draft-n-min or"
+  },
+  {
+   "flag": "--draft-n-min",
+   "long_name": "--draft-n-min",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "the argument has been removed. use --spec-draft-n-min or"
+  },
+  {
+   "flag": "--spec-ngram-size-n",
+   "long_name": "--spec-ngram-size-n",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "the argument has been removed. use the respective"
+  },
+  {
+   "flag": "--spec-ngram-size-m",
+   "long_name": "--spec-ngram-size-m",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "the argument has been removed. use the respective"
+  },
+  {
+   "flag": "--spec-ngram-min-hits",
+   "long_name": "--spec-ngram-min-hits",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "the argument has been removed. use the respective"
+  },
+  {
+   "flag": "-lcs",
+   "long_name": "--lookup-cache-static",
+   "kind": "value",
+   "placeholder": "FNAME",
+   "help": "path to static lookup cache to use for lookup decoding (not updated by"
+  },
+  {
+   "flag": "--lookup-cache-static",
+   "long_name": "--lookup-cache-static",
+   "kind": "value",
+   "placeholder": "FNAME",
+   "help": "path to static lookup cache to use for lookup decoding (not updated by"
+  },
+  {
+   "flag": "-lcd",
+   "long_name": "--lookup-cache-dynamic",
+   "kind": "value",
+   "placeholder": "FNAME",
+   "help": "path to dynamic lookup cache to use for lookup decoding (updated by"
+  },
+  {
+   "flag": "--lookup-cache-dynamic",
+   "long_name": "--lookup-cache-dynamic",
+   "kind": "value",
+   "placeholder": "FNAME",
+   "help": "path to dynamic lookup cache to use for lookup decoding (updated by"
+  },
+  {
+   "flag": "--kv-unified-per-slot",
+   "long_name": "--kv-unified-per-slot",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "context limit per parallel slot (default: unset, behavior unchanged)."
+  },
+  {
+   "flag": "-ctxcp",
+   "long_name": "--ctx-checkpoints",
+   "kind": "value",
+   "placeholder": "N",
+   "help": ""
+  },
+  {
+   "flag": "--ctx-checkpoints",
+   "long_name": "--ctx-checkpoints",
+   "kind": "value",
+   "placeholder": "N",
+   "help": ""
+  },
+  {
+   "flag": "--swa-checkpoints",
+   "long_name": "--swa-checkpoints",
+   "kind": "value",
+   "placeholder": "N",
+   "help": ""
+  },
+  {
+   "flag": "-cms",
+   "long_name": "--checkpoint-min-step",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "minimum spacing between context checkpoints in tokens (default: 8192,"
+  },
+  {
+   "flag": "--checkpoint-min-step",
+   "long_name": "--checkpoint-min-step",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "minimum spacing between context checkpoints in tokens (default: 8192,"
+  },
+  {
+   "flag": "-cram",
+   "long_name": "--cache-ram",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "set the maximum cache size in MiB (default: 8192, 0 for decision"
+  },
+  {
+   "flag": "--cache-ram",
+   "long_name": "--cache-ram",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "set the maximum cache size in MiB (default: 8192, 0 for decision"
+  },
+  {
+   "flag": "-cdisk",
+   "long_name": "--cache-disk",
+   "kind": "value",
+   "placeholder": "PATH",
+   "help": "experimental: directory of the disk prompt cache: the prompts that are"
+  },
+  {
+   "flag": "--cache-disk",
+   "long_name": "--cache-disk",
+   "kind": "value",
+   "placeholder": "PATH",
+   "help": "experimental: directory of the disk prompt cache: the prompts that are"
+  },
+  {
+   "flag": "--cache-disk-max-size",
+   "long_name": "--cache-disk-max-size",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "set the maximum size of the disk prompt cache directory in MiB, the"
+  },
+  {
+   "flag": "--cache-disk-min-tokens",
+   "long_name": "--cache-disk-min-tokens",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "minimum number of tokens for a prompt to be saved to the disk prompt"
+  },
+  {
+   "flag": "-kvu",
+   "long_name": "--kv-unified",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--kv-unified",
+   "long_name": "--kv-unified",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "-no-kvu",
+   "long_name": "--kv-unified",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--no-kv-unified",
+   "long_name": "--no-kv-unified",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--cache-idle-slots",
+   "long_name": "--cache-idle-slots",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--no-cache-idle-slots",
+   "long_name": "--no-cache-idle-slots",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--kv-unified-preempt",
+   "long_name": "--kv-unified-preempt",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--no-kv-unified-preempt",
+   "long_name": "--no-kv-unified-preempt",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--context-shift",
+   "long_name": "--context-shift",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "whether to use context shift on infinite text generation (default:"
+  },
+  {
+   "flag": "--no-context-shift",
+   "long_name": "--no-context-shift",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "whether to use context shift on infinite text generation (default:"
+  },
+  {
+   "flag": "-r",
+   "long_name": "--reverse-prompt",
+   "kind": "value",
+   "placeholder": "PROMPT",
+   "help": "halt generation at PROMPT, return control in interactive mode"
+  },
+  {
+   "flag": "--reverse-prompt",
+   "long_name": "--reverse-prompt",
+   "kind": "value",
+   "placeholder": "PROMPT",
+   "help": "halt generation at PROMPT, return control in interactive mode"
+  },
+  {
+   "flag": "-sp",
+   "long_name": "--special",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "special tokens output enabled (default: false)"
+  },
+  {
+   "flag": "--special",
+   "long_name": "--special",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "special tokens output enabled (default: false)"
+  },
+  {
+   "flag": "--warmup",
+   "long_name": "--warmup",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "whether to perform warmup with an empty run (default: enabled)"
+  },
+  {
+   "flag": "--no-warmup",
+   "long_name": "--no-warmup",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "whether to perform warmup with an empty run (default: enabled)"
+  },
+  {
+   "flag": "--spm-infill",
+   "long_name": "--spm-infill",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "use Suffix/Prefix/Middle pattern for infill (instead of"
+  },
+  {
+   "flag": "--pooling",
+   "long_name": "--pooling",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "{none,mean,cls,last,rank}     pooling type for embeddings, use model default if unspecified"
+  },
+  {
+   "flag": "-np",
+   "long_name": "--parallel",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "number of server slots (default: -1, -1 = auto)"
+  },
+  {
+   "flag": "--parallel",
+   "long_name": "--parallel",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "number of server slots (default: -1, -1 = auto)"
+  },
+  {
+   "flag": "-cb",
+   "long_name": "--cont-batching",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--cont-batching",
+   "long_name": "--cont-batching",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "-nocb",
+   "long_name": "--cont-batching",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--no-cont-batching",
+   "long_name": "--no-cont-batching",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "-mm",
+   "long_name": "--mmproj",
+   "kind": "value",
+   "placeholder": "FILE",
+   "help": "path to a multimodal projector file. see tools/mtmd/README.md"
+  },
+  {
+   "flag": "--mmproj",
+   "long_name": "--mmproj",
+   "kind": "value",
+   "placeholder": "FILE",
+   "help": "path to a multimodal projector file. see tools/mtmd/README.md"
+  },
+  {
+   "flag": "-mmu",
+   "long_name": "--mmproj-url",
+   "kind": "value",
+   "placeholder": "URL",
+   "help": "URL to a multimodal projector file. see tools/mtmd/README.md"
+  },
+  {
+   "flag": "--mmproj-url",
+   "long_name": "--mmproj-url",
+   "kind": "value",
+   "placeholder": "URL",
+   "help": "URL to a multimodal projector file. see tools/mtmd/README.md"
+  },
+  {
+   "flag": "--mmproj-auto",
+   "long_name": "--mmproj-auto",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--no-mmproj",
+   "long_name": "--no-mmproj",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--no-mmproj-auto",
+   "long_name": "--no-mmproj-auto",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--mmproj-offload",
+   "long_name": "--mmproj-offload",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "whether to enable GPU offloading for multimodal projector (default:"
+  },
+  {
+   "flag": "--no-mmproj-offload",
+   "long_name": "--no-mmproj-offload",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "whether to enable GPU offloading for multimodal projector (default:"
+  },
+  {
+   "flag": "-mmdev",
+   "long_name": "--mmproj-device",
+   "kind": "value",
+   "placeholder": "DEVICE",
+   "help": "device to use for multimodal projector (none = don't offload, default:"
+  },
+  {
+   "flag": "--mmproj-device",
+   "long_name": "--mmproj-device",
+   "kind": "value",
+   "placeholder": "DEVICE",
+   "help": "device to use for multimodal projector (none = don't offload, default:"
+  },
+  {
+   "flag": "--image-min-tokens",
+   "long_name": "--image-min-tokens",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "minimum number of tokens each image can take, only used by vision"
+  },
+  {
+   "flag": "--image-max-tokens",
+   "long_name": "--image-max-tokens",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "maximum number of tokens each image can take, only used by vision"
+  },
+  {
+   "flag": "--mtmd-batch-max-tokens",
+   "long_name": "--mtmd-batch-max-tokens",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "maximum number of image tokens per batch when encoding images"
+  },
+  {
+   "flag": "--video-fps",
+   "long_name": "--video-fps",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "target video frame rate (default: 4.0)"
+  },
+  {
+   "flag": "--video-timestamp-interval",
+   "long_name": "--video-timestamp-interval",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "interval in milliseconds between text timestamps (default: 5000)"
+  },
+  {
+   "flag": "--video-ffmpeg-dir",
+   "long_name": "--video-ffmpeg-dir",
+   "kind": "value",
+   "placeholder": "DIR",
+   "help": "path to the directory containing ffmpeg and ffprobe (default: search"
+  },
+  {
+   "flag": "-a",
+   "long_name": "--alias",
+   "kind": "value",
+   "placeholder": "STRING",
+   "help": "set model name aliases, comma-separated (to be used by API)"
+  },
+  {
+   "flag": "--alias",
+   "long_name": "--alias",
+   "kind": "value",
+   "placeholder": "STRING",
+   "help": "set model name aliases, comma-separated (to be used by API)"
+  },
+  {
+   "flag": "--tags",
+   "long_name": "--tags",
+   "kind": "value",
+   "placeholder": "STRING",
+   "help": "set model tags, comma-separated (informational, not used for routing)"
+  },
+  {
+   "flag": "--embd-normalize",
+   "long_name": "--embd-normalize",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "normalisation for embeddings (default: 2) (-1=none, 0=max absolute"
+  },
+  {
+   "flag": "--host",
+   "long_name": "--host",
+   "kind": "value",
+   "placeholder": "HOST",
+   "help": "IP addresses to listen on, comma-separated, or UNIX socket paths"
+  },
+  {
+   "flag": "--port",
+   "long_name": "--port",
+   "kind": "value",
+   "placeholder": "PORT",
+   "help": "port to listen (default: 9931)"
+  },
+  {
+   "flag": "--reuse-port",
+   "long_name": "--reuse-port",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "allow multiple sockets to bind to the same port (default: disabled)"
+  },
+  {
+   "flag": "--path",
+   "long_name": "--path",
+   "kind": "value",
+   "placeholder": "PATH",
+   "help": "path to serve static files from (default: )"
+  },
+  {
+   "flag": "--cors-origins",
+   "long_name": "--cors-origins",
+   "kind": "value",
+   "placeholder": "ORIGINS",
+   "help": "comma-separated list of allowed origins for CORS (default: *)"
+  },
+  {
+   "flag": "--cors-methods",
+   "long_name": "--cors-methods",
+   "kind": "value",
+   "placeholder": "METHODS",
+   "help": "comma-separated list of allowed methods for CORS (default: GET, POST,"
+  },
+  {
+   "flag": "--cors-headers",
+   "long_name": "--cors-headers",
+   "kind": "value",
+   "placeholder": "HEADERS",
+   "help": "comma-separated list of allowed headers for CORS (default: *)"
+  },
+  {
+   "flag": "--cors-credentials",
+   "long_name": "--cors-credentials",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--no-cors-credentials",
+   "long_name": "--no-cors-credentials",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--api-prefix",
+   "long_name": "--api-prefix",
+   "kind": "value",
+   "placeholder": "PREFIX",
+   "help": "prefix path the server serves from, without the trailing slash"
+  },
+  {
+   "flag": "--ui-config",
+   "long_name": "--ui-config",
+   "kind": "value",
+   "placeholder": "JSON",
+   "help": "JSON that provides default UI settings (overrides UI defaults)"
+  },
+  {
+   "flag": "--webui-config",
+   "long_name": "--webui-config",
+   "kind": "value",
+   "placeholder": "JSON",
+   "help": "JSON that provides default UI settings (overrides UI defaults)"
+  },
+  {
+   "flag": "--ui-config-file",
+   "long_name": "--ui-config-file",
+   "kind": "value",
+   "placeholder": "PATH",
+   "help": ""
+  },
+  {
+   "flag": "--webui-config-file",
+   "long_name": "--webui-config-file",
+   "kind": "value",
+   "placeholder": "PATH",
+   "help": ""
+  },
+  {
+   "flag": "--ui-mcp-proxy",
+   "long_name": "--ui-mcp-proxy",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--webui-mcp-proxy",
+   "long_name": "--webui-mcp-proxy",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--no-ui-mcp-proxy",
+   "long_name": "--no-ui-mcp-proxy",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--no-webui-mcp-proxy",
+   "long_name": "--no-webui-mcp-proxy",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--ui-mcp-proxy-allow-private-urls",
+   "long_name": "--ui-mcp-proxy-allow-private-urls",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "allow the MCP CORS proxy to reach local or private addresses (e.g. MCP"
+  },
+  {
+   "flag": "--tools",
+   "long_name": "--tools",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "TOOL1,TOOL2,...                 experimental: whether to enable built-in tools for AI agents - do not"
+  },
+  {
+   "flag": "--tools-runtime",
+   "long_name": "--tools-runtime",
+   "kind": "value",
+   "placeholder": "OPTION",
+   "help": "experimental: run tools in a separate runtime environment (default:"
+  },
+  {
+   "flag": "--allow-unauthenticated-tools",
+   "long_name": "--allow-unauthenticated-tools",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "allow server tools, MCP servers or MCP proxy on a non-loopback address"
+  },
+  {
+   "flag": "--mcp-servers-config",
+   "long_name": "--mcp-servers-config",
+   "kind": "value",
+   "placeholder": "PATH",
+   "help": "experimental: path to JSON file with MCP server definitions"
+  },
+  {
+   "flag": "--mcp-servers-json",
+   "long_name": "--mcp-servers-json",
+   "kind": "value",
+   "placeholder": "JSON",
+   "help": "experimental: inline JSON with MCP server definitions"
+  },
+  {
+   "flag": "-ag",
+   "long_name": "--agent",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "whether to enable CORS proxy and all built-in tools - do not enable in"
+  },
+  {
+   "flag": "--agent",
+   "long_name": "--agent",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "whether to enable CORS proxy and all built-in tools - do not enable in"
+  },
+  {
+   "flag": "-no-ag",
+   "long_name": "--agent",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "whether to enable CORS proxy and all built-in tools - do not enable in"
+  },
+  {
+   "flag": "--no-agent",
+   "long_name": "--no-agent",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "whether to enable CORS proxy and all built-in tools - do not enable in"
+  },
+  {
+   "flag": "--ui-agent",
+   "long_name": "--ui-agent",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "deprecated and ignored: Llama Chat offers the browser's tools and MCP"
+  },
+  {
+   "flag": "--ui",
+   "long_name": "--ui",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "whether to enable Llama Chat, the built-in chat app (default: enabled)"
+  },
+  {
+   "flag": "--webui",
+   "long_name": "--webui",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "whether to enable Llama Chat, the built-in chat app (default: enabled)"
+  },
+  {
+   "flag": "--no-ui",
+   "long_name": "--no-ui",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "whether to enable Llama Chat, the built-in chat app (default: enabled)"
+  },
+  {
+   "flag": "--no-webui",
+   "long_name": "--no-webui",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "whether to enable Llama Chat, the built-in chat app (default: enabled)"
+  },
+  {
+   "flag": "--connect",
+   "long_name": "--connect",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "(experimental) open a peer-to-peer tunnel for server using"
+  },
+  {
+   "flag": "--connect-code",
+   "long_name": "--connect-code",
+   "kind": "value",
+   "placeholder": "CODE",
+   "help": "manually specify a 40-character code for --connect (default: generate"
+  },
+  {
+   "flag": "--embedding",
+   "long_name": "--embedding",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "restrict to only support embedding use case; use only with dedicated"
+  },
+  {
+   "flag": "--embeddings",
+   "long_name": "--embeddings",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "restrict to only support embedding use case; use only with dedicated"
+  },
+  {
+   "flag": "--rerank",
+   "long_name": "--rerank",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "enable reranking endpoint on server (default: disabled)"
+  },
+  {
+   "flag": "--reranking",
+   "long_name": "--reranking",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "enable reranking endpoint on server (default: disabled)"
+  },
+  {
+   "flag": "--api-key",
+   "long_name": "--api-key",
+   "kind": "value",
+   "placeholder": "KEY",
+   "help": "API key to use for authentication, multiple keys can be provided as a"
+  },
+  {
+   "flag": "--api-key-file",
+   "long_name": "--api-key-file",
+   "kind": "value",
+   "placeholder": "FNAME",
+   "help": "path to file containing API keys, one per line; lines starting with a"
+  },
+  {
+   "flag": "--ssl-key-file",
+   "long_name": "--ssl-key-file",
+   "kind": "value",
+   "placeholder": "FNAME",
+   "help": "path to file a PEM-encoded SSL private key"
+  },
+  {
+   "flag": "--ssl-cert-file",
+   "long_name": "--ssl-cert-file",
+   "kind": "value",
+   "placeholder": "FNAME",
+   "help": "path to file a PEM-encoded SSL certificate"
+  },
+  {
+   "flag": "--chat-template-kwargs",
+   "long_name": "--chat-template-kwargs",
+   "kind": "value",
+   "placeholder": "STRING",
+   "help": "sets additional params for the json template parser, must be a valid"
+  },
+  {
+   "flag": "-to",
+   "long_name": "--timeout",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "server read/write timeout in seconds (default: 3600)"
+  },
+  {
+   "flag": "--timeout",
+   "long_name": "--timeout",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "server read/write timeout in seconds (default: 3600)"
+  },
+  {
+   "flag": "--sse-ping-interval",
+   "long_name": "--sse-ping-interval",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "server SSE ping interval in seconds (-1 = disabled, default: 30)"
+  },
+  {
+   "flag": "--threads-http",
+   "long_name": "--threads-http",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "number of threads used to process HTTP requests (default: -1)"
+  },
+  {
+   "flag": "--cache-prompt",
+   "long_name": "--cache-prompt",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "whether to enable prompt caching (default: enabled)"
+  },
+  {
+   "flag": "--no-cache-prompt",
+   "long_name": "--no-cache-prompt",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "whether to enable prompt caching (default: enabled)"
+  },
+  {
+   "flag": "--cache-reuse",
+   "long_name": "--cache-reuse",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "min chunk size to attempt reusing from the cache via KV shifting,"
+  },
+  {
+   "flag": "--metrics",
+   "long_name": "--metrics",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "enable prometheus compatible metrics endpoint (default: disabled)"
+  },
+  {
+   "flag": "--props",
+   "long_name": "--props",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "enable changing global properties via POST /props (default: disabled)"
+  },
+  {
+   "flag": "--slots",
+   "long_name": "--slots",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "expose slots monitoring endpoint (default: enabled)"
+  },
+  {
+   "flag": "--no-slots",
+   "long_name": "--no-slots",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "expose slots monitoring endpoint (default: enabled)"
+  },
+  {
+   "flag": "--slot-save-path",
+   "long_name": "--slot-save-path",
+   "kind": "value",
+   "placeholder": "PATH",
+   "help": "path to save slot kv cache (default: disabled)"
+  },
+  {
+   "flag": "--media-path",
+   "long_name": "--media-path",
+   "kind": "value",
+   "placeholder": "PATH",
+   "help": "directory for loading local media files; files can be accessed via"
+  },
+  {
+   "flag": "--media-allow-private-urls",
+   "long_name": "--media-allow-private-urls",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "allow http(s) media URLs (e.g. image_url) that point to local or"
+  },
+  {
+   "flag": "--models-dir",
+   "long_name": "--models-dir",
+   "kind": "value",
+   "placeholder": "PATH",
+   "help": "directory containing models for the router server (default: disabled)"
+  },
+  {
+   "flag": "--models-preset",
+   "long_name": "--models-preset",
+   "kind": "value",
+   "placeholder": "PATH",
+   "help": "path to INI file containing model presets for the router server"
+  },
+  {
+   "flag": "--models-max",
+   "long_name": "--models-max",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "for router server, maximum number of models to load simultaneously"
+  },
+  {
+   "flag": "--models-memory-margin",
+   "long_name": "--models-memory-margin",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "for router server, MiB of device memory to keep free per device,"
+  },
+  {
+   "flag": "--service-sock",
+   "long_name": "--service-sock",
+   "kind": "value",
+   "placeholder": "PATH",
+   "help": "for router server, UNIX socket (ending in .sock) of the service API"
+  },
+  {
+   "flag": "--models-autoload",
+   "long_name": "--models-autoload",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--no-models-autoload",
+   "long_name": "--no-models-autoload",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--jinja",
+   "long_name": "--jinja",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "whether to use jinja template engine for chat (default: enabled)"
+  },
+  {
+   "flag": "--no-jinja",
+   "long_name": "--no-jinja",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "whether to use jinja template engine for chat (default: enabled)"
+  },
+  {
+   "flag": "--reasoning-format",
+   "long_name": "--reasoning-format",
+   "kind": "value",
+   "placeholder": "FORMAT",
+   "help": "controls whether thought tags are allowed and/or extracted from the"
+  },
+  {
+   "flag": "-rea",
+   "long_name": "--reasoning",
+   "kind": "boolval",
+   "placeholder": "[on|off|auto]",
+   "help": "Use reasoning/thinking in the chat ('on', 'off', or 'auto', default:"
+  },
+  {
+   "flag": "--reasoning",
+   "long_name": "--reasoning",
+   "kind": "boolval",
+   "placeholder": "[on|off|auto]",
+   "help": "Use reasoning/thinking in the chat ('on', 'off', or 'auto', default:"
+  },
+  {
+   "flag": "--reasoning-effort",
+   "long_name": "--reasoning-effort",
+   "kind": "value",
+   "placeholder": "LEVEL",
+   "help": "reasoning effort level given to the chat template: 'default' to keep"
+  },
+  {
+   "flag": "--reasoning-budget",
+   "long_name": "--reasoning-budget",
+   "kind": "value",
+   "placeholder": "N",
+   "help": "token budget for thinking: -1 for unrestricted, 0 for immediate end,"
+  },
+  {
+   "flag": "--reasoning-budget-message",
+   "long_name": "--reasoning-budget-message",
+   "kind": "value",
+   "placeholder": "MESSAGE",
+   "help": "message injected before the end-of-thinking tag when reasoning budget"
+  },
+  {
+   "flag": "--reasoning-preserve",
+   "long_name": "--reasoning-preserve",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--no-reasoning-preserve",
+   "long_name": "--no-reasoning-preserve",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--chat-template",
+   "long_name": "--chat-template",
+   "kind": "value",
+   "placeholder": "JINJA_TEMPLATE",
+   "help": "set custom jinja chat template (default: template taken from model's"
+  },
+  {
+   "flag": "--chat-template-file",
+   "long_name": "--chat-template-file",
+   "kind": "value",
+   "placeholder": "JINJA_TEMPLATE_FILE",
+   "help": ""
+  },
+  {
+   "flag": "--skip-chat-parsing",
+   "long_name": "--skip-chat-parsing",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--no-skip-chat-parsing",
+   "long_name": "--no-skip-chat-parsing",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--prefill-assistant",
+   "long_name": "--prefill-assistant",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--no-prefill-assistant",
+   "long_name": "--no-prefill-assistant",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--chat-input-special",
+   "long_name": "--chat-input-special",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "--no-chat-input-special",
+   "long_name": "--no-chat-input-special",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ""
+  },
+  {
+   "flag": "-sps",
+   "long_name": "--slot-prompt-similarity",
+   "kind": "value",
+   "placeholder": "SIMILARITY",
+   "help": ""
+  },
+  {
+   "flag": "--slot-prompt-similarity",
+   "long_name": "--slot-prompt-similarity",
+   "kind": "value",
+   "placeholder": "SIMILARITY",
+   "help": ""
+  },
+  {
+   "flag": "--lora-init-without-apply",
+   "long_name": "--lora-init-without-apply",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "load LoRA adapters without applying them (apply later via POST"
+  },
+  {
+   "flag": "--sleep-idle-seconds",
+   "long_name": "--sleep-idle-seconds",
+   "kind": "value",
+   "placeholder": "SECONDS",
+   "help": "number of seconds of idleness after which the server will sleep"
+  },
+  {
+   "flag": "--log-prompts-dir",
+   "long_name": "--log-prompts-dir",
+   "kind": "value",
+   "placeholder": "PATH",
+   "help": "Log prompts to directory (auto-created if not present; only used for"
+  },
+  {
+   "flag": "--tts-lang",
+   "long_name": "--tts-lang",
+   "kind": "value",
+   "placeholder": "FNAME",
+   "help": "language (ISO 639-1) for audio generation"
+  },
+  {
+   "flag": "--tts-voice",
+   "long_name": "--tts-voice",
+   "kind": "value",
+   "placeholder": "VOICE",
+   "help": "voice for audio generation (model-dependent)"
+  },
+  {
+   "flag": "--embd-gemma-default",
+   "long_name": "--embd-gemma-default",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "use default EmbeddingGemma model (note: can download weights from the"
+  },
+  {
+   "flag": "--fim-qwen-1",
+   "long_name": "--fim-qwen-1",
+   "kind": "bool",
+   "placeholder": "",
+   "help": ".5b-default                 use default Qwen 2.5 Coder 1.5B (note: can download weights from the"
+  },
+  {
+   "flag": "--fim-qwen-3b-default",
+   "long_name": "--fim-qwen-3b-default",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "use default Qwen 2.5 Coder 3B (note: can download weights from the"
+  },
+  {
+   "flag": "--fim-qwen-7b-default",
+   "long_name": "--fim-qwen-7b-default",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "use default Qwen 2.5 Coder 7B (note: can download weights from the"
+  },
+  {
+   "flag": "--fim-qwen-7b-spec",
+   "long_name": "--fim-qwen-7b-spec",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "use Qwen 2.5 Coder 7B + 0.5B draft for speculative decoding (note: can"
+  },
+  {
+   "flag": "--fim-qwen-14b-spec",
+   "long_name": "--fim-qwen-14b-spec",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "use Qwen 2.5 Coder 14B + 0.5B draft for speculative decoding (note:"
+  },
+  {
+   "flag": "--fim-qwen-30b-default",
+   "long_name": "--fim-qwen-30b-default",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "use default Qwen 3 Coder 30B A3B Instruct (note: can download weights"
+  },
+  {
+   "flag": "--gpt-oss-20b-default",
+   "long_name": "--gpt-oss-20b-default",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "use gpt-oss-20b (note: can download weights from the internet)"
+  },
+  {
+   "flag": "--gpt-oss-120b-default",
+   "long_name": "--gpt-oss-120b-default",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "use gpt-oss-120b (note: can download weights from the internet)"
+  },
+  {
+   "flag": "--vision-gemma-4b-default",
+   "long_name": "--vision-gemma-4b-default",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "use Gemma 3 4B QAT (note: can download weights from the internet)"
+  },
+  {
+   "flag": "--vision-gemma-12b-default",
+   "long_name": "--vision-gemma-12b-default",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "use Gemma 3 12B QAT (note: can download weights from the internet)"
+  },
+  {
+   "flag": "--spec-default",
+   "long_name": "--spec-default",
+   "kind": "bool",
+   "placeholder": "",
+   "help": "enable default speculative decoding config"
+  }
+ ]
+}
