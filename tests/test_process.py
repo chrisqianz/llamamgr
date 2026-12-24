@@ -89,11 +89,50 @@ async def test_double_start_rejected_and_stop(tmp_path):
     assert not mgr.running
 
 
+@pytest.mark.asyncio
+async def test_adopt_external_server_and_stop(tmp_path):
+    fake = tmp_path / "llama-server"
+    fake.write_text("#!/bin/sh\n sleep 120\n")
+    fake.chmod(0o755)
+    ext = await asyncio.create_subprocess_exec(
+        str(fake), "--model", "/m/x.gguf", "--port", "8123"
+    )
+    try:
+        mgr = ServerManager()
+        tpl = Template(name="adopted", model="/m/x.gguf", port=8123)
+        assert await mgr.adopt(str(fake), {"adopted": tpl})
+        st = mgr.status()
+        assert st.running and st.adopted and st.pid == ext.pid
+        assert st.template_name == "adopted"  # 按 --model 匹配回模板
+        assert mgr.template is tpl
+        # 已接管时再次接管 / 启动应被拒绝
+        assert not await mgr.adopt(str(fake), {"adopted": tpl})
+        await mgr.stop(grace=2)
+        assert not mgr.running
+        assert mgr.template is None
+        await asyncio.wait_for(ext.wait(), timeout=5)
+    finally:
+        if ext.returncode is None:
+            ext.kill()
+            await ext.wait()
+
+
+@pytest.mark.asyncio
+async def test_adopt_no_server(tmp_path, monkeypatch):
+    # 真机上可能真有 llama-server 在跑：mock 进程列表为空，测'无可接管'分支
+    import psutil
+
+    monkeypatch.setattr(psutil, "process_iter", lambda *a, **k: iter(()))
+    mgr = ServerManager()
+    assert not await mgr.adopt(str(tmp_path / "llama-server"), {})
+    assert not mgr.running
+
+
 def test_status_caches_psutil_process(monkeypatch):
     import psutil
 
     mgr = ServerManager()
-    mgr._proc = type("P", (), {"pid": 999999, "returncode": None})()
+    mgr._proc = type("P", (), {"pid": 999999, "returncode": None})()  # type: ignore[assignment]
     mgr._template = Template(name="t")
 
     created = []

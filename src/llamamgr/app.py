@@ -422,6 +422,7 @@ class LlamaMgrApp(App):
         self.query_one("#logs-panel").border_title = "实时日志 (Live Logs)"
         await self._refresh_templates()
         self._refresh_status()
+        self.run_worker(self._adopt_existing(), exclusive=True, group="lifecycle")
         self.set_interval(1.0, self._refresh_status)
         self.query_one("#template-list", ListView).focus()
         if not self.cfg.engine_path:
@@ -470,6 +471,7 @@ class LlamaMgrApp(App):
             lines = [
                 f"[green]● RUNNING[/green]   PID: {st.pid}   运行时间: {format_uptime(st.uptime)}",
                 f"地址: {address}   模板: {tpl}",
+                *(["[dim]已接管后台进程（上次退出时保持运行）；实时日志不可用[/dim]"] if st.adopted else []),
                 f"模型: {self._short_path(template.model) if template and template.model else '-'}",
             ]
             if template is not None:
@@ -575,8 +577,17 @@ class LlamaMgrApp(App):
         await self._refresh_templates()
         await self._start_inner(tpl)
 
+    async def _adopt_existing(self) -> None:
+        """接管上次退出时选择'保持后台运行'遗留的 llama-server。"""
+        if await self.manager.adopt(self.cfg.engine_path, self.cfg.templates):
+            await self._refresh_templates()
+            self._refresh_status()
+            self.notify(f"已接管后台运行的 llama-server（PID {self.manager.status().pid}）")
+
     async def _stop_inner(self) -> None:
-        if not self.manager.running:
+        if not self.manager.running and not await self.manager.adopt(
+            self.cfg.engine_path, self.cfg.templates
+        ):
             self.notify("没有运行中的服务", severity="warning")
             return
         await self.manager.stop()

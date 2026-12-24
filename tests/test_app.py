@@ -23,7 +23,14 @@ def seeded_config(tmp_path, monkeypatch):
 
 
 @pytest.mark.asyncio
-async def test_app_mounts_and_lists_templates(seeded_config):
+async def test_app_mounts_and_lists_templates(seeded_config, monkeypatch):
+    # 真机上可能有 llama-server 在跑：禁止 mount 时接管，保持 STOPPED 预期
+    import llamamgr.process as proc_mod
+
+    async def _no_adopt(self, *args, **kwargs):
+        return False
+
+    monkeypatch.setattr(proc_mod.ServerManager, "adopt", _no_adopt)
     app = LlamaMgrApp()
     async with app.run_test() as pilot:
         await pilot.pause()
