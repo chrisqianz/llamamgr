@@ -62,3 +62,11 @@ tests/        配置解析、进程托管、TUI pilot 测试
 .venv/bin/python -m pytest tests/ -q
 .venv/bin/ruff check src tests
 ```
+
+## License
+
+MIT + NO CLAUDE License (MITNC-1.0) —— 见 [LICENSE](LICENSE)。
+
+除 Anthropic, PBC 及其关联方外，任何人均可自由使用、修改、分发与销售；
+Anthropic 及其关联方（包括 Claude、Claude Code 等系统）不享有任何权利，
+且禁止将本项目提供给上述方使用。
