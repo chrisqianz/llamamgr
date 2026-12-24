@@ -6,6 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "llamamgr"
 version = "1.0.0"
 description = "llama.cpp llama-server 终端管理 TUI（Textual）"
+license = {text = "MIT + NO CLAUDE License (MITNC-1.0)"}
 requires-python = ">=3.10"
 dependencies = [
     "textual>=0.80",
